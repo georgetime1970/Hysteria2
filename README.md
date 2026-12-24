@@ -378,6 +378,7 @@ Let's Encrypt 对同一域名 **7 天内最多签发 5 张** 证书。卸载时�
 🔧 解决方案：
 
 - 已过时 ~~Chrome 安装 [WebRTC Network Limiter](https://chromewebstore.google.com/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia)，在 `扩展程序选项` 中选择 `Use my proxy server`。~~
+- 不开 TUN 模式时，Chrome 可安装 [VPN Leak Guard](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn)（Manifest V3，核心功能免费），打开 `Block WebRTC leaks` 开关，即把 `webRTCIPHandlingPolicy` 设为 `disable_non_proxied_udp`，与上面 `Use my proxy server` 是同一策略。
 - 在 `Clash Verge` 电脑端打开 `TUN模式` , 并开启 `严格路由` 模式 , 这样当你使用 `规则模式` 或 `全局模式` 时, 就不会出现 `WebRTC 泄露` 了
 
 ---
